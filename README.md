@@ -12,7 +12,7 @@ An Arduino-based animatronic head with seven servo motors, joystick control and 
 
 ## Overview
 
-This project started as a team term project for **Introduction to Robotics (ME1092M)** as part of the Robotics minor at **IIT Guwahati**.
+This project started as a term project for **Introduction to Robotics (ME1092M)** as part of the Robotics minor at **IIT Guwahati**.
 
 The initial work involved studying the head assembly in SolidWorks and bench testing of servos. The current focus is on how the head accelerates, changes direction and comes to rest during a turn.
 
